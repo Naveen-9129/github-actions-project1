@@ -1,0 +1,12 @@
+name: First-workflow
+on: workflow - dispatch
+jobs:
+   first-job:
+        runs-on: ubuntu-latest
+        steps:
+          - name: print greetings
+            run: echo "hello world"
+          - name: print good bye
+            run: |
+              echo "this is first pipeline"
+              echo "workflow ececuted successfully"
